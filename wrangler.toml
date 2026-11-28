@@ -1,0 +1,9 @@
+# Debe llamarse EXACTAMENTE igual que tu Worker en Cloudflare
+name = "fenix-activacion"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# Pega aquí el ID de tu KV (Cloudflare -> Storage & Databases -> KV -> tu namespace -> copiar ID)
+[[kv_namespaces]]
+binding = "KV"
+id = "PEGA_AQUI_EL_ID_DEL_KV"
