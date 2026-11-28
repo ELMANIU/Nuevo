@@ -1,0 +1,8 @@
+# Debe llamarse EXACTAMENTE igual que tu Worker en Cloudflare
+name = "nuevo"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "3350c0d74be8414ea73b0a8aa971eea5"
